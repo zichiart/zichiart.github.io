@@ -251,12 +251,16 @@
   font-size: 1.25em;
 
 }
-.topnav a.hover {
+	.topnav a.hover {
+	  background-color: #fff;
+	  color: #800080;
+	}
 
-  color: #00ff00;
-}
+	.topnav a.active {
+	  background-color: #0c80ed;
+	  color: #000;
+	}
 
-.topnav a.active {
-
-  color: #000;
+.topnav a.visited {
+  color: #FF0000;
 }
