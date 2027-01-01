@@ -2040,15 +2040,21 @@ input, select, textarea {
   font-size: 14px;
 }
 
-.topnav a:hover {
-
-  color: #00ff00;
+}
+.topnav a.hover {
+	background-color: #fff;
+	color: #800080;
 }
 
 .topnav a.active {
-
-  color: #add8e6;
+	background-color: #0c80ed;
+	color: #000;
 }
+
+.topnav a.visited {
+color: #FF0000;
+}
+
 .mobileShow {display: none;}
 
   /* Smartphone Portrait and Landscape */

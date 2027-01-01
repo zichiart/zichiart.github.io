@@ -234,7 +234,7 @@
 	}
 	.topnav {
 	  overflow: hidden;
-	  background: #fff url('images/bg04.png');
+	  background: #fff;
 	}
 
 	.topnav a {
